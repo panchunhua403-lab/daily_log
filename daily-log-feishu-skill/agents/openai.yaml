@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人每日记录"
+  short_description: "记录学习工作，生成复盘、周报和简历素材"
+  default_prompt: "请把我今天学习和工作的内容整理成日志，预览后写入飞书多维表格。"

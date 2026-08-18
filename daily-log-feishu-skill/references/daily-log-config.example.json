@@ -1,0 +1,13 @@
+{
+  "name": "个人成长日志",
+  "base_token": "YOUR_BASE_TOKEN",
+  "table_id": "YOUR_TABLE_ID",
+  "table_name": "每日记录",
+  "url": "https://example.feishu.cn/base/YOUR_BASE_TOKEN",
+  "identity": "user",
+  "time_zone": "Asia/Shanghai",
+  "owner_open_id": "YOUR_USER_OPEN_ID",
+  "bot_open_id": "YOUR_BOT_OPEN_ID",
+  "bot_name": "YOUR_BOT_NAME",
+  "cli_path": ""
+}
